@@ -1,5 +1,5 @@
 {
-  "name": "quicklock",
+  "name": "deadbolt-app",
   "version": "0.1.0",
   "description": "An open source encryption app that even your mom can use.",
   "license": "MIT",
@@ -7,8 +7,8 @@
   "main": "public/electron.js",
   "homepage": "./",
   "build": {
-    "appId": "org.alichtman.quicklock",
-    "productName": "quicklock",
+    "appId": "org.alichtman.deadbolt",
+    "productName": "deadbolt",
     "files": [
       "build/**/*",
       "node_modules/**/*"
